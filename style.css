@@ -1,0 +1,25 @@
+:root {
+    --bg-primary: #121212;
+    --bg-secondary: #000000;
+    --text-primary: #FFFFFF;
+    --text-secondary: #A5A5A5;
+    --boder-color: #262626;
+    --icon-stroke: #FFFFFF;
+    --icon-hover: #CCCCCC;
+    --like-red: #ED4956;
+    --story-border: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-secondary);
+    font-family: 'Source Sans 3', sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
